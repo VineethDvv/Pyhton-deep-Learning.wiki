@@ -1,4 +1,5 @@
 Name : Vineeth Dudipalli
+
 ICP-1
 
 1. State differences between Python 2 and Python 3 version. 
@@ -43,8 +44,21 @@ Output
 ![](https://github.com/VineethDvv/Pyhton-deep-Learning/blob/master/Task2-1%20Output.PNG)
 
 – Take two numbers from user and perform arithmetic operations on them.
-Code
+
+Source Code
 ![](https://github.com/VineethDvv/Pyhton-deep-Learning/blob/master/Task2-2%20Code.PNG)
 Output
 ![](https://github.com/VineethDvv/Pyhton-deep-Learning/blob/master/Task2-2%20result.PNG)
+
+3.  Write a program that accepts a sentence and prints the number of letters, words and digits in 
+      Sentence.
+•Sample input:
+•Python CS 5590
+•Sample output:
+•Letters: 8  words: 3      Digits: 4
+
+Source Code
+![](https://github.com/VineethDvv/Pyhton-deep-Learning/blob/master/task3%20Code.PNG)
+Output
+https://github.com/VineethDvv/Pyhton-deep-Learning/blob/master/Task3%20Output.PNG
 
