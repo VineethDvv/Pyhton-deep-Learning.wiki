@@ -60,5 +60,5 @@ Output
 Source Code
 ![](https://github.com/VineethDvv/Pyhton-deep-Learning/blob/master/task3%20Code.PNG)
 Output
-https://github.com/VineethDvv/Pyhton-deep-Learning/blob/master/Task3%20Output.PNG
+![](https://github.com/VineethDvv/Pyhton-deep-Learning/blob/master/Task3%20Output.PNG)
 
